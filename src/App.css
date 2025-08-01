@@ -1,38 +1,58 @@
-.App {
-  text-align: center;
+.header-container{
+    background:red;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.header-container a{
+    color:white !important
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.header-container  a.active{
+    color:white;
+    font-weight:bold;
 }
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.navbar-container{
+    position:relative;
 }
-
-.App-link {
-  color: #61dafb;
+.navbar-container > div {
+    position: absolute;
+    right: 10px;
 }
+.service-container{
+    background: red;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.service-title{
+    color:white;
+    margin-top:20px;
+    margin-bottom:20px;
+}
+.service-card{
+    
+    display:flex;
+    justify-content:center;
+}
+.w-80{
+    width:80%;
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+}
+.card-title{
+    color:red;
+    font-weight:bold;
+}
+.usefull-link > li {
+    list-style: none;
+    height:50px;
+    line-height:50px;
+}
+.usefull-link > li >a {
+    text-decoration:none;
+    color:red;
+    font-weight:bold;
+}
+.about-image{
+    width:700px;
+    height:700px;
+}
+.contect-container{
+    margin-top: 100px!important;
 }
